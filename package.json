@@ -1,0 +1,15 @@
+{
+  "name": "dr-durai-footcare",
+  "version": "1.0.0",
+  "description": "Medical website for Dr. Durai's Diabetes & Foot Care Centre",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}
